@@ -1,4 +1,4 @@
-# **TinyTasks**
+# **NanoTasks**
 
 *A simple task tracker built to learn the complete web development process.*
 
@@ -32,4 +32,4 @@ This project is a learning exercise to understand planning, designing, developin
 
 
 **Live Website**
-Visit TinyTasks: https://tinytasks-s.vercel.app
+Visit NanoTasks: https://tinytasks-s.vercel.app
