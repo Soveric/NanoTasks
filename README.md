@@ -32,4 +32,4 @@ This project is a learning exercise to understand planning, designing, developin
 
 
 **Live Website**
-Visit NanoTasks: https://tinytasks-s.vercel.app
+Visit NanoTasks: https://nanotasks.vercel.app
